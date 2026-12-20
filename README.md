@@ -157,7 +157,7 @@ No activity data yet. Start coding to fill this section! 🚀
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#28](https://github.com/DMARU9/STOCK-INVESTMENT-ANALYZER/pull/28) in [DMARU9/STOCK-INVESTMENT-ANALYZER](https://github.com/DMARU9/STOCK-INVESTMENT-ANALYZER)
+1. 🎉 Merged PR [#30](https://github.com/DMARU9/STOCK-INVESTMENT-ANALYZER/pull/30) in [DMARU9/STOCK-INVESTMENT-ANALYZER](https://github.com/DMARU9/STOCK-INVESTMENT-ANALYZER)
 <!--END_SECTION:activity-->
 
 ---
